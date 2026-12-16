@@ -1,0 +1,6 @@
+body{margin:0;font:17px/1.55 -apple-system,system-ui,"Segoe UI",Roboto,sans-serif;color:#1f2b45;background:#f6f8fc}
+main{max-width:680px;margin:0 auto;padding:32px 20px 60px}
+h1{font-size:28px;margin:0 0 4px}h2{font-size:20px;margin:28px 0 6px}
+.sub{color:#5b6b8a;margin:0 0 24px}a{color:#2a6fd6}
+.card{background:#fff;border-radius:14px;padding:18px 20px;box-shadow:0 1px 4px rgba(0,0,0,.08);margin:14px 0}
+footer{margin-top:40px;color:#7a879f;font-size:14px}
