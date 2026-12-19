@@ -1,0 +1,21 @@
+# Pinkfun Studio
+
+> Pinkfun Studio is an independent game studio making friendly, easy-to-pick-up games for phones, tablets and web browsers. Website: https://pinkfunstudio.com/ · Contact: pinkfunstudio@gmail.com
+
+All our games are free to start. Each game page below has a description, features, how to play and the official link to play or download.
+
+## Games
+
+- [Siegeward](https://pinkfunstudio.com/siegeward/): Siegeward is a strategy game where you grow your army from humble bean fields and lead it into epic castle sieges. Tap to deploy troops and drop powerful heroes into battle to turn the tide. Platform: Browser · phone, tablet, computer. Price: Free. Play / download: https://poki.com/en/g/siegeward
+- [Chess Bash](https://pinkfunstudio.com/chessbash/): Chess Bash is chess where every piece has hit points, levels up and fights back. Move like chess, fight like an RPG: a capture is a fight, pieces trade blows and go down with a KO. Play it solo, or face to face with a friend on one iPhone or iPad. Platform: iPhone & iPad. Price: Free download · one-time purchase for the full game. Play / download: https://apps.apple.com/us/app/chess-bash/id6848006955
+- [Ink Ninja](https://pinkfunstudio.com/inkninja/): Ink Ninja is a side-scrolling ninja action adventure in ten chapters: run, dash, wall-jump, slash ink demons and beat the bosses. Upgrade your ninja and unlock new skills at shrines along the way. Platform: Browser · TapTap Play. Price: Free, no ads. Play / download: https://play.taptap.com/p/h572wb-ink-ninja
+
+## Support and policies
+
+- [Chess Bash support](https://pinkfunstudio.com/chessbash/support): FAQ, restoring purchases, contact.
+- [Chess Bash privacy policy](https://pinkfunstudio.com/chessbash/privacy): the app collects no data.
+- [Website privacy policy](https://pinkfunstudio.com/privacy)
+
+## Contact
+
+- Email: pinkfunstudio@gmail.com

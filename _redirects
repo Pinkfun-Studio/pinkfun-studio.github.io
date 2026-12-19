@@ -1,0 +1,6 @@
+/chess-bash /chessbash/ 301
+/chess-bash/* /chessbash/:splat 301
+/ink-ninja /inkninja/ 301
+/ink-ninja/* /inkninja/ 301
+/games /#games 301
+/games/* /#games 301
