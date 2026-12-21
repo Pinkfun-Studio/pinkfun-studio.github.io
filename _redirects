@@ -2,5 +2,13 @@
 /chess-bash/* /chessbash/:splat 301
 /ink-ninja /inkninja/ 301
 /ink-ninja/* /inkninja/ 301
+/skyfire-iron-armada /skyfire/ 301
+/skyfire-iron-armada/* /skyfire/ 301
+/nova-fleet /novafleet/ 301
+/nova-fleet/* /novafleet/ 301
+/stealth-hero /stealthhero/ 301
+/stealth-hero/* /stealthhero/ 301
+/pet-conga /petconga/ 301
+/pet-conga/* /petconga/ 301
 /games /#games 301
 /games/* /#games 301
