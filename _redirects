@@ -1,5 +1,7 @@
 /chess-bash /chessbash/ 301
 /chess-bash/* /chessbash/:splat 301
+/math-sidekicks /math-for-two/ 301
+/math-sidekicks/* /math-for-two/:splat 301
 /ink-ninja /inkninja/ 301
 /ink-ninja/* /inkninja/ 301
 /skyfire-iron-armada /skyfire/ 301
