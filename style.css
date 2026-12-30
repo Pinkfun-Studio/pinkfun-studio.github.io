@@ -6,14 +6,18 @@ img{max-width:100%;height:auto}
 .wrap,main.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
 .top{background:#fff;border-bottom:1px solid #f3d3e3;position:sticky;top:0;z-index:5}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px;flex-wrap:wrap}
+.brand img{border-radius:10px}
 .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;color:var(--ink);text-decoration:none}
 .top nav{display:flex;gap:18px}.top nav a{color:var(--ink);text-decoration:none;font-weight:600}
-.hero{background:linear-gradient(135deg,#ff5fa2,#ff9a6b);color:#fff;padding:56px 0 64px}
+.hero{background:linear-gradient(135deg,#ff5fa2,#ff9a6b);color:#fff;padding:40px 0 44px}
 .hero h1{font-size:clamp(34px,6vw,56px);line-height:1.1;margin:0 0 14px}
 .hero p{font-size:19px;max-width:640px}
 .btn{display:inline-block;background:var(--pink);color:#fff;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:999px}
 .btn:hover{background:var(--pink-d)}
+.hero .wrap{display:grid;grid-template-columns:1fr minmax(0,330px);gap:36px;align-items:center}
+.herologo{display:block;width:100%;height:auto;filter:drop-shadow(0 6px 18px rgba(120,20,70,.25))}
 .hero .btn{background:#fff;color:var(--pink-d)}
+.hero .btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff}
 .btn.big{font-size:18px;padding:13px 24px}
 h2{font-size:26px;margin:44px 0 14px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px}
@@ -21,6 +25,20 @@ h2{font-size:26px;margin:44px 0 14px}
 .game .cover img{display:block;width:100%;aspect-ratio:1}
 .game .body{padding:14px 18px 18px}
 .game h3{margin:0 0 2px;font-size:22px}.game h3 a{color:var(--ink);text-decoration:none}
+.kids{background:#fff3d6;margin-top:52px;padding:8px 0 40px}
+.kids h2{margin-top:32px}
+.kids .grid{grid-template-columns:repeat(auto-fill,minmax(250px,340px))}
+.intro{max-width:640px;margin:0 0 20px}
+.logos{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;max-width:760px}
+.logocard h3{margin:14px 0 2px;font-size:20px}
+.logopic{background:#fff;border-radius:18px;padding:22px;display:flex;justify-content:center;box-shadow:0 2px 10px rgba(120,40,80,.10)}
+.logopic img{height:260px;width:auto}
+.gamepage section.wide{max-width:none}
+.eps{margin-bottom:16px}
+.ep{color:var(--ink);text-decoration:none}
+.ep img{display:block;width:100%}
+.ep .body{display:block}.ep strong{display:block;font-size:19px;margin-bottom:4px}
+[id]{scroll-margin-top:76px}
 .meta{color:var(--mute);font-size:15px;margin:0 0 8px}
 .actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:12px 0 0}
 .more{font-weight:600}
@@ -37,4 +55,5 @@ h2{font-size:26px;margin:44px 0 14px}
 main:not([class]){max-width:760px;margin:0 auto;padding:0 20px 20px}
 .bottom{margin-top:56px;padding:22px 0 34px;border-top:1px solid #f3d3e3;color:var(--mute);font-size:15px}
 footer:not(.bottom){margin-top:40px;color:#7a879f;font-size:14px}
-@media (max-width:640px){.gamehead{grid-template-columns:1fr}.hero{padding:40px 0 46px}.top nav{gap:14px}}
+@media (max-width:760px){.hero .wrap{grid-template-columns:1fr;gap:20px}.herologo{width:min(230px,62vw);margin:0 auto;order:-1}}
+@media (max-width:640px){.gamehead{grid-template-columns:1fr}.hero{padding:26px 0 38px}.top .wrap{padding-top:8px;padding-bottom:8px;gap:4px 12px}.top nav{gap:16px;font-size:16px}[id]{scroll-margin-top:100px}}

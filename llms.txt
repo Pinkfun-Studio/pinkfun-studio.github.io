@@ -1,6 +1,6 @@
 # Pinkfun Studio
 
-> Pinkfun Studio is an independent game studio making friendly, easy-to-pick-up games for phones, tablets and web browsers. Website: https://pinkfunstudio.com/ · Contact: pinkfunstudio@gmail.com
+> Pinkfun Studio is an independent studio making friendly, easy-to-pick-up games for phones, tablets and web browsers, plus cartoons and apps that help kids learn. Website: https://pinkfunstudio.com/ · Contact: pinkfunstudio@gmail.com
 
 All our games are free to start. Each game page below has a description, features, how to play and the official link to play or download.
 
@@ -14,10 +14,21 @@ All our games are free to start. Each game page below has a description, feature
 - [Stealth Hero](https://pinkfunstudio.com/stealthhero/): Stealth Hero is a light-hearted stealth game: sneak past robot guards, grab the keycard and free the captured inventors. Hide in bushes and throw rubber ducks to send the robots the wrong way. Platform: Browser · TapTap Play. Price: Free, no ads. Play / download: https://play.taptap.com/g/4j8w7t-stealth-hero
 - [Pet Conga](https://pinkfunstudio.com/petconga/): Pet Conga is a cozy 3D collecting game: walk little islands, break candy blocks for coins, hatch cute pets and lead your growing pet line to new islands. Platform: Browser · TapTap Play. Price: Free, no ads. Play / download: https://play.taptap.com/g/sjrdtv-pet-conga
 
+## Kids and learning
+
+- [Tikko and the Track Crew](https://pinkfunstudio.com/tikko/): Tikko and the Track Crew is a 3D cartoon for children aged 2 to 5, made to look like a box of wooden toys come to life. Tikko the little train and six vehicle friends fix, build and help their way through the day, and children pick up English letters, first words, counting and everyday good habits along the way. (YouTube · cartoon in English · ages 2 to 5.) Watch: https://www.youtube.com/playlist?list=PLZavyfnab3uo
+- [Math for Two](https://pinkfunstudio.com/math-for-two/): Math for Two is a math game for parents and kids: two players sit face to face at one phone or tablet, each solves puzzles from their own grade, and both can win. No ads, no accounts. (iPhone & iPad · Grades 1–9 · coming soon to the App Store.)
+
+## Logo
+
+- Full color: https://pinkfunstudio.com/brand/pinkfun-logo-color.png
+- One color: https://pinkfunstudio.com/brand/pinkfun-logo-mono.png
+
 ## Support and policies
 
 - [Chess Bash support](https://pinkfunstudio.com/chessbash/support): FAQ, restoring purchases, contact.
 - [Chess Bash privacy policy](https://pinkfunstudio.com/chessbash/privacy): the app collects no data.
+- [Math for Two privacy policy](https://pinkfunstudio.com/math-for-two/privacy): the app collects no data.
 - [Website privacy policy](https://pinkfunstudio.com/privacy)
 
 ## Contact

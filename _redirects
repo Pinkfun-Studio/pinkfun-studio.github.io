@@ -12,5 +12,9 @@
 /stealth-hero/* /stealthhero/ 301
 /pet-conga /petconga/ 301
 /pet-conga/* /petconga/ 301
+/kids /#kids 301
+/kids/* /#kids 301
+/logo /#logo 301
+/tikko-and-the-track-crew /tikko/ 301
 /games /#games 301
 /games/* /#games 301
