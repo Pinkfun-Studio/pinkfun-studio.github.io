@@ -12,6 +12,10 @@
 /stealth-hero/* /stealthhero/ 301
 /pet-conga /petconga/ 301
 /pet-conga/* /petconga/ 301
+/hats-away /hatsaway/ 301
+/hats-away/* /hatsaway/ 301
+/lanterns-adrift /lanternsadrift/ 301
+/lanterns-adrift/* /lanternsadrift/ 301
 /kids /#kids 301
 /kids/* /#kids 301
 /logo /#logo 301
